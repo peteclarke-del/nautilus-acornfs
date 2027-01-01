@@ -1,3 +1,3 @@
 """Safe userspace access to Acorn filesystems."""
 
-__version__ = "0.3.4"
+__version__ = "0.3.5"

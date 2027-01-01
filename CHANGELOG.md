@@ -5,6 +5,14 @@ All notable changes to Nautilus AcornFS are recorded here. The project follows
 
 ## Unreleased
 
+## 0.3.5 - 2027-01-01
+
+### Changed
+
+- Update the release build tools: build 1.6.1, setuptools 84.2.1, wheel 0.48.0
+  and cyclonedx-bom 9.0.2.
+- Accept pytest 9 in the development requirements.
+
 ## 0.3.4 - 2026-11-06
 
 ### Fixed
